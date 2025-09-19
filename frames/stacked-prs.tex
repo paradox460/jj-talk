@@ -1,0 +1,22 @@
+\begin{frame}
+  \frametitle{Stacked PRs}
+  \begin{itemize}
+    \item Breaking up larger change into associated smaller changes
+    \begin{itemize}
+      \item Any smaller changes can be merged together as needed
+      \item Whole change wont land till everything merges
+    \end{itemize}
+    \item Terrible GitHub support
+    \begin{itemize}
+      \item Tools like Graphite
+      \item Doing it in git is painful due to tons of rebases
+      \item PR bases will change constantly, depending on where in the stack is merged
+    \end{itemize}
+    \item Decent support in other forges
+    \begin{itemize}
+      \item Tangled.sh has first class stacked PRs (and jj support)
+      \item GitLab has some stacked PRs
+      \item Gerrit has always done this
+    \end{itemize}
+  \end{itemize}
+\end{frame}

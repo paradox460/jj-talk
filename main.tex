@@ -1,0 +1,53 @@
+\documentclass[16pt]{beamer}
+
+\usetheme{default}
+\title{Jujutsu vcs}
+\subtitle{Like git, but not bad}
+\date{}
+\beamertemplatenavigationsymbolsempty
+
+\setbeamercolor{background canvas}{bg=black}
+\setbeamercolor{normal text}{fg=white}
+\setbeamercolor{titlelike}{fg=white}
+
+\usepackage{fontspec}
+\setsansfont{Helvetica Neue}
+\renewcommand{\familydefault}{\sfdefault}
+
+\setbeamerfont{title}{size=\Huge}
+\setbeamerfont{subtitle}{size=\Large}
+\setbeamerfont{frametitle}{size=\Large}
+
+\setbeamertemplate{frametitle}{
+  \vspace{2em}
+  \begin{centering}
+    \textbf{\insertframetitle}
+    \par
+  \end{centering}
+  \vspace{0.5em}
+}
+
+\setbeamertemplate{itemize item}{\color{white}\large\textbullet}
+\setbeamertemplate{itemize subitem}{\color{white}\normalsize\textbullet}
+\setbeamertemplate{itemize subsubitem}{\color{white}\small\textbullet}
+
+\begin{document}
+
+\input{frames/titlepage.tex}
+\input{frames/what-is-jujutsu.tex}
+\input{frames/git-paradigm.tex}
+\input{frames/jj-paradigm.tex}
+\input{frames/new-repos.tex}
+\input{frames/basic-workflow.tex}
+\input{frames/the-log.tex}
+\input{frames/my-git-workflow-squash.tex}
+\input{frames/that-same-workflow-in-jj.tex}
+\input{frames/rebasing-in-git.tex}
+\input{frames/rebasing-in-jj.tex}
+\input{frames/working-with-other-people.tex}
+\input{frames/anonymous-branches.tex}
+\input{frames/stacked-prs.tex}
+\input{frames/stacked-prs-in-jj.tex}
+\input{frames/extra-megamerge.tex}
+
+\end{document}

@@ -1,0 +1,12 @@
+\begin{frame}
+  \frametitle{My git workflow (squash)}
+  \begin{itemize}
+    \item Create a bunch of changes, maybe not all related
+    \item If I have to step away, just make WIP commits and leave notes to myself
+    \begin{itemize}
+      \item Don't use git stash for anything other than an escape hatch in bad rebase/merge
+    \end{itemize}
+    \item When finished with a feature/story/whatever, split into discrete commits, either by resetting to start of branch OR by interactive rebase
+    \item Commits are generally sequential, regardless of the dependence of one commit on another
+  \end{itemize}
+\end{frame}

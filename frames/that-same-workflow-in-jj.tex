@@ -1,0 +1,12 @@
+\begin{frame}
+  \frametitle{That same workflow in jj}
+  \begin{itemize}
+    \item Create a bunch of changes, maybe not all related
+    \item If I have to step away, do nothing, as my changes are already stored in a change. Maybe run jj describe to leave notes to myself
+    \item When finished with a feature/story/whatever, use jj split to split up a change into logical changes
+    \begin{itemize}
+      \item I made a script that recursively invokes jj split --interactive until there’s nothing left in the head change
+    \end{itemize}
+    \item Use jj rebase to move commits around, reordering, parallelizing, and serializing where needed
+  \end{itemize}
+\end{frame}

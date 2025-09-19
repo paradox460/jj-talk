@@ -1,0 +1,12 @@
+\begin{frame}
+  \frametitle{Stacked PRs in jj}
+  \begin{itemize}
+    \item jj doesn't actually have anything specific for sacked PRs
+    \item Generally you'd make a stacked PR with each change between the base and the head as its own PR
+    \begin{itemize}
+      \item Can do multiple changes in a stacked PR, but requires more input
+    \end{itemize}
+      \item Tools like jj-stack handle the automation, but the plumbing isn't as complex as git-based tools
+    \item Free rebases are the key to stacked PRs
+  \end{itemize}
+\end{frame}
